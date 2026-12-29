@@ -12,14 +12,22 @@
 
 Design your own main screen for **RadioMaster TX16S MK3** (800×480 colour screen, EdgeTX 3.0+) with drag and drop, and turn it into a Lua widget the radio can run (`/WIDGETS/<NAME>/main.lua`). No coding needed.
 
+### New in 1.6
+
+- **Fast, smooth screens on EdgeTX 2.11 and newer:** the widget uses EdgeTX's LVGL system, so the screen is built once and only changed values are redrawn. No stutter and no "CPU limit" errors. EdgeTX 2.10 and older can still get the classic code.
+- **Ring gauges**, **rounded corners** and a new **FPV / Drone template**
+- Changing a value on the radio now opens EdgeTX's own source picker window
+
+![FPV template on the radio](docs/fpv.png)
+
 ### Features
 
-- **Telemetry elements:** values, bar gauges, timers, switch states, flight mode, model name, clock, radio battery, text, boxes, images
+- **Telemetry elements:** values, ring gauges, bar gauges, timers, switch states, flight mode, model name, clock, radio battery, text, boxes, images
 - **Warnings:** a value turns a warning colour (and can blink) when it goes below or above a threshold, e.g. a low battery
 - **Artificial horizon** that moves with pitch and roll
 - **3D helicopter model** that rotates with pitch, roll and yaw, viewed from behind; the rotor spins up when the model is armed
 - **Edit on the radio:** in full-screen mode, tap a value to choose its sensor and warning threshold directly on the radio (saved per model)
-- **Ready-made templates:** Rotorflight helicopter, helicopter with 3D model, airplane, airplane with artificial horizon
+- **Ready-made templates:** FPV / drone, Rotorflight helicopter, helicopter with 3D model, airplane, airplane with artificial horizon
 - **True-size preview** matching the radio's fonts, plus a **radio CPU meter** so the widget stays within EdgeTX's Lua limit
 - **One click to SD card:** writes the widget straight to the radio's SD card
 - **8 languages** (English, Türkçe, Deutsch, Español, Français, Italiano, Português, Русский) and **your own language files**
@@ -54,14 +62,20 @@ If this program is useful to you, you can support its development with the **Spo
 
 **RadioMaster TX16S MK3** (800×480 renkli ekran, EdgeTX 3.0+) için kendi ana ekranını sürükle-bırak ile tasarla ve kumandanın çalıştırabileceği bir Lua widget'ına (`/WIDGETS/<AD>/main.lua`) çevir. Kod yazmak gerekmez.
 
+### 1.6'daki yenilikler
+
+- **EdgeTX 2.11 ve üstünde hızlı, akıcı ekranlar:** widget EdgeTX'in LVGL sistemini kullanır; ekran bir kez kurulur, sadece değişen değerler yeniden çizilir. Takılma ve "CPU limit" hatası olmaz. EdgeTX 2.10 ve öncesi için klasik kod hâlâ seçilebilir.
+- **Halka göstergeler**, **yuvarlak köşeler** ve yeni **FPV / Drone şablonu**
+- Kumandada bir değeri değiştirmek artık EdgeTX'in kendi kaynak seçme penceresini açar
+
 ### Özellikler
 
-- **Telemetri öğeleri:** değerler, çubuk göstergeler, zamanlayıcılar, anahtar durumları, uçuş modu, model adı, saat, kumanda pili, metin, kutular, resimler
+- **Telemetri öğeleri:** değerler, halka göstergeler, çubuk göstergeler, zamanlayıcılar, anahtar durumları, uçuş modu, model adı, saat, kumanda pili, metin, kutular, resimler
 - **Uyarılar:** bir değer eşiğin altına ya da üstüne geçince uyarı rengine döner, istersen yanıp söner (örneğin düşük pil)
 - Pitch ve roll ile hareket eden **yapay ufuk**
 - Pitch, roll ve yaw ile dönen, arkadan görünen **3B helikopter modeli**; model arm edilince rotor dönmeye başlar
 - **Kumandada değiştirme:** tam ekranda bir değere dokunup sensörünü ve uyarı eşiğini doğrudan kumandadan seç (her model için ayrı saklanır)
-- **Hazır şablonlar:** Rotorflight helikopter, 3B modelli helikopter, uçak, yapay ufuklu uçak
+- **Hazır şablonlar:** FPV / drone, Rotorflight helikopter, 3B modelli helikopter, uçak, yapay ufuklu uçak
 - Kumandanın fontlarıyla aynı **gerçek boyutlu önizleme** ve widget'ın EdgeTX Lua sınırında kalması için **kumanda CPU göstergesi**
 - **Tek tıkla SD kart:** widget'ı doğrudan kumandanın SD kartına yazar
 - **8 dil** (Türkçe, English, Deutsch, Español, Français, Italiano, Português, Русский) ve **kendi dil dosyan**

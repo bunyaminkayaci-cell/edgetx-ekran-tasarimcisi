@@ -12,6 +12,12 @@
 
 Design your own main screen for **RadioMaster TX16S MK3** (800×480 colour screen, EdgeTX 3.0+) with drag and drop, and turn it into a Lua widget the radio can run (`/WIDGETS/<NAME>/main.lua`). No coding needed.
 
+### New in 1.7
+
+- **Full-screen design with its own top bar, trims and sliders:** the widget draws the model name, flight mode, signal bars, radio battery and clock itself, plus the 4 trims and the S1/S2/LS/RS sliders. Turn off EdgeTX's own top bar and trims and everything looks like one design.
+- **Themes:** Night, Cockpit, Ocean, Forest, Carbon and Daylight (readable in the sun), applied to the whole design with one click.
+- All templates updated to the new full-screen layout.
+
 ### New in 1.6
 
 - **Fast, smooth screens on EdgeTX 2.11 and newer:** the widget uses EdgeTX's LVGL system, so the screen is built once and only changed values are redrawn. No stutter and no "CPU limit" errors. EdgeTX 2.10 and older can still get the classic code.
@@ -22,7 +28,7 @@ Design your own main screen for **RadioMaster TX16S MK3** (800×480 colour scree
 
 ### Features
 
-- **Telemetry elements:** values, ring gauges, bar gauges, timers, switch states, flight mode, model name, clock, radio battery, text, boxes, images
+- **Telemetry elements:** top bar, trims, sliders, values, ring gauges, bar gauges, timers, switch states, flight mode, model name, clock, radio battery, text, boxes, images
 - **Warnings:** a value turns a warning colour (and can blink) when it goes below or above a threshold, e.g. a low battery
 - **Artificial horizon** that moves with pitch and roll
 - **3D helicopter model** that rotates with pitch, roll and yaw, viewed from behind; the rotor spins up when the model is armed
@@ -62,6 +68,12 @@ If this program is useful to you, you can support its development with the **Spo
 
 **RadioMaster TX16S MK3** (800×480 renkli ekran, EdgeTX 3.0+) için kendi ana ekranını sürükle-bırak ile tasarla ve kumandanın çalıştırabileceği bir Lua widget'ına (`/WIDGETS/<AD>/main.lua`) çevir. Kod yazmak gerekmez.
 
+### 1.7'deki yenilikler
+
+- **Kendi üst çubuğu, trimleri ve sürgüleri olan tam ekran tasarım:** widget model adını, uçuş modunu, sinyal çubuklarını, kumanda pilini ve saati kendisi çizer; 4 trimi ve S1/S2/LS/RS sürgülerini de gösterir. EdgeTX'in kendi üst çubuğunu ve trimlerini kapatınca her şey tek bir tasarım gibi görünür.
+- **Temalar:** Gece, Kokpit, Okyanus, Orman, Karbon ve Gündüz (güneşte okunur); tek tıkla bütün tasarıma uygulanır.
+- Bütün şablonlar yeni tam ekran düzene göre güncellendi.
+
 ### 1.6'daki yenilikler
 
 - **EdgeTX 2.11 ve üstünde hızlı, akıcı ekranlar:** widget EdgeTX'in LVGL sistemini kullanır; ekran bir kez kurulur, sadece değişen değerler yeniden çizilir. Takılma ve "CPU limit" hatası olmaz. EdgeTX 2.10 ve öncesi için klasik kod hâlâ seçilebilir.
@@ -70,7 +82,7 @@ If this program is useful to you, you can support its development with the **Spo
 
 ### Özellikler
 
-- **Telemetri öğeleri:** değerler, halka göstergeler, çubuk göstergeler, zamanlayıcılar, anahtar durumları, uçuş modu, model adı, saat, kumanda pili, metin, kutular, resimler
+- **Telemetri öğeleri:** üst çubuk, trimler, sürgüler, değerler, halka göstergeler, çubuk göstergeler, zamanlayıcılar, anahtar durumları, uçuş modu, model adı, saat, kumanda pili, metin, kutular, resimler
 - **Uyarılar:** bir değer eşiğin altına ya da üstüne geçince uyarı rengine döner, istersen yanıp söner (örneğin düşük pil)
 - Pitch ve roll ile hareket eden **yapay ufuk**
 - Pitch, roll ve yaw ile dönen, arkadan görünen **3B helikopter modeli**; model arm edilince rotor dönmeye başlar
